@@ -191,6 +191,27 @@ MSc Data Science & Analytics
 
 ---
 
+## 🏆 Certifications
+
+### Microsoft Certified: Fabric Analytics Engineer Associate (DP-600)
+
+![Microsoft](https://img.shields.io/badge/Microsoft-DP--600-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+
+**Issuing Organization:** Microsoft
+
+**Skills:**
+- Microsoft Fabric
+- Power BI
+- Lakehouse and Data Warehouse
+- Semantic Modeling
+- SQL and DAX
+- Enterprise Data Analytics
+
+[Verify My Certification](https://learn.microsoft.com/en-gb/users/rahulpendam-1176/credentials/ccd0b4c950068d98)
+
+---
+
+
 ## 🌐 Languages
 
 - English — C1
