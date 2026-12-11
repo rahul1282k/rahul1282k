@@ -214,8 +214,8 @@ MSc Data Science & Analytics
 
 ## 🌐 Languages
 
-- English — C1
-- French — A2
+- English — C1 (Advanced)
+- French — A2 (TCF Tout Public)
 
 ---
 
